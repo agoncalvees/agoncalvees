@@ -4,13 +4,13 @@
 
 ### Full-Stack Developer · React / Next.js · Node.js / NestJS · TypeScript
 
-**Building production SaaS products from frontend to backend.**
+**Building and shipping SaaS products across frontend, backend and infrastructure.**
 
 João Pessoa, Brazil · Open to remote opportunities
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-arthurgoncalves.dev-111111?style=flat-square&logo=vercel&logoColor=white)](https://www.arthurgoncalves.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arthur%20Gonçalves-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agoncalvees/)
-![Profile Views](https://komarev.com/ghpvc/?username=Sheiden1&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=agoncalvees&style=flat-square&label=Profile+Views)
 
 </div>
 
@@ -20,14 +20,14 @@ João Pessoa, Brazil · Open to remote opportunities
 
 I'm a **Full-Stack Developer** focused on building real products from end to end.
 
-My main experience comes from developing and evolving **LegisLink**, a GovTech SaaS for parliamentary office management, where I work across frontend, backend, databases, integrations and deployment.
+I currently build and evolve **LegisLink**, a GovTech SaaS for parliamentary office management, working across frontend, backend, databases, integrations and deployment.
 
-I enjoy turning business requirements into simple, maintainable product features, especially dashboards, internal tools and SaaS applications.
+My focus is turning business requirements into reliable, maintainable product features.
 
 - **Frontend:** responsive interfaces, dashboards and complex user workflows
 - **Backend:** REST APIs, business rules, authentication and authorization
 - **Data:** relational modeling, migrations and multi-tenant applications
-- **Production:** testing, CI/CD, monitoring, cloud deployments and AWS-based infrastructure
+- **Production:** testing, CI/CD, monitoring, cloud deployments and AWS
 - **AI-assisted development:** Claude, Codex and AI workflows for architecture, implementation and code review
 
 ---
@@ -75,9 +75,9 @@ I enjoy turning business requirements into simple, maintainable product features
 
 **GovTech SaaS for parliamentary office management.**
 
-Responsible for full-stack development across the platform, working on dashboards, legislative workflows, agendas, teams, contacts, finance, authentication, organization-based permissions, APIs, storage and external integrations.
+Full-stack development across the platform, from product interfaces and dashboards to APIs, business rules, databases and infrastructure.
 
-Built and evolved production features involving frontend, backend, databases and infrastructure, working directly with business and legal requirements.
+I work on features involving legislative workflows, agendas, teams, contacts, finance, authentication, organization-based permissions, file storage and external integrations.
 
 `Next.js` · `React` · `TypeScript` · `NestJS` · `Prisma` · `PostgreSQL` · `AWS` · `Cloudflare R2` · `Clerk` · `Sentry`
 
@@ -87,21 +87,21 @@ Built and evolved production features involving frontend, backend, databases and
 
 **Study platform focused on flashcards, review and interactive learning flows.**
 
-Developed as a product-focused application with responsive interfaces, authentication, persistent user data and structured study workflows.
+Built as a product-focused web application with responsive interfaces, authentication, persistent user data and structured study experiences.
 
-The project is focused on creating a simple and scalable study experience across desktop and mobile.
+The project is designed around a simple experience that works consistently across desktop and mobile.
 
 `Next.js` · `React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Tailwind CSS`
 
 ---
 
-## What I work with
+## What I Work With
 
 - End-to-end **SaaS development**
 - Responsive dashboards and product interfaces
 - **REST API** design and backend architecture
 - Authentication and authorization
-- Organization-based permissions
+- Organization-based access control
 - Multi-tenant application workflows
 - PostgreSQL data modeling and migrations
 - AWS and cloud infrastructure
@@ -111,9 +111,9 @@ The project is focused on creating a simple and scalable study experience across
 
 ---
 
-## Currently focused on
+## Currently Focused On
 
-Building scalable web applications with a strong focus on:
+Building scalable web products with a strong focus on:
 
 `Full Stack Development` · `SaaS` · `React` · `Next.js` · `NestJS` · `TypeScript` · `PostgreSQL` · `AWS`
 
