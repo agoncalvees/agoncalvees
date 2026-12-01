@@ -83,7 +83,7 @@ I work on features involving legislative workflows, agendas, teams, contacts, fi
 
 ---
 
-### [Flashcards Lab](https://flashcardslab.me/)
+### [Zuppi](https://zuppi.study)
 
 **Study platform focused on flashcards, review and interactive learning flows.**
 
